@@ -513,7 +513,155 @@ img {
 .bottom-links a {
   margin-left: 15px;
 }
+/* ================= 科普教育 Hero ================= */
+.edu-hero{
+  position: relative;
+  width: 100%;
+  height: 78vh;
+  min-height: 480px;
+  background: url("https://images.unsplash.com/photo-1599571234909-29ed5d1322b0?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+.edu-hero-mask{
+  position: absolute; inset: 0;
+  background: linear-gradient(90deg, rgba(20,18,40,0.85) 0%, rgba(30,25,60,0.55) 55%, rgba(20,18,40,0.2) 100%);
+}
+.edu-hero-inner{
+  position: relative; z-index: 2;
+  width: 100%;
+  padding: 0 40px;
+}
+.edu-hero-text{ max-width: 620px; color: #fff; }
+.edu-hero-en{
+  font-size: 12px; letter-spacing: 3px;
+  color: #9d94d1; margin-bottom: 18px;
+}
+.edu-hero-title{
+  font-size: 40px; line-height: 1.15;
+  font-weight: bold; margin-bottom: 18px;
+}
+.edu-hero-desc{
+  font-size: 14px; color: #d8d5e6;
+  margin-bottom: 32px; line-height: 1.8;
+}
+.edu-hero-btn{
+  display: inline-flex; align-items: center; gap: 30px;
+  background: #fff; color: #222;
+  padding: 12px 24px; font-size: 13px;
+  transition: all .3s ease;
+}
+.edu-hero-btn span{ transition: transform .3s ease; }
+.edu-hero-btn:hover{ background: #2c1b5e; color: #fff; }
+.edu-hero-btn:hover span{ transform: translateX(4px); }
 
+/* ================= 近期活动 ================= */
+.programs{
+  padding: 70px 40px;
+  background: #fff;
+}
+.programs-head{
+  display: flex; justify-content: space-between; align-items: flex-end;
+  margin-bottom: 40px; gap: 40px;
+}
+.programs-en{
+  font-size: 12px; letter-spacing: 3px;
+  color: #4a3f8c; margin-bottom: 10px;
+}
+.programs-title{
+  font-size: 32px; font-weight: bold; color: #222;
+}
+.programs-intro{
+  font-size: 14px; color: #888;
+  max-width: 420px; text-align: right; line-height: 1.8;
+}
+.programs-tabs{
+  display: flex; gap: 36px;
+  border-bottom: 1px solid #eee;
+  margin-bottom: 36px;
+}
+.programs-tabs a{
+  font-size: 13px; color: #999;
+  padding-bottom: 12px; position: relative;
+  transition: color .3s;
+}
+.programs-tabs a.active{ color: #222; font-weight: bold; }
+.programs-tabs a.active::after,
+.programs-tabs a:hover::after{
+  content: ""; position: absolute; left: 0; bottom: -1px;
+  width: 100%; height: 2px; background: #2c1b5e;
+}
+.program-grid{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+.program-card{
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 4px;
+  overflow: hidden;
+  transition: all .35s ease;
+}
+.program-card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(44,27,94,0.12);
+  border-color: #d8d2ea;
+}
+.program-img-wrap{
+  position: relative;
+  overflow: hidden;
+}
+.program-img-wrap img{
+  width: 100%; height: 210px;
+  object-fit: cover;
+  transition: transform .5s ease;
+}
+.program-card:hover .program-img-wrap img{ transform: scale(1.06); }
+.program-num{
+  position: absolute; top: 14px; left: 14px;
+  width: 30px; height: 30px; border-radius: 50%;
+  background: #fff; color: #333;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 12px; z-index: 2;
+}
+.program-body{ padding: 22px 20px 24px; }
+.program-cat{
+  font-size: 12px; color: #4a3f8c; margin-bottom: 10px;
+}
+.program-name{
+  font-size: 17px; font-weight: bold; color: #222;
+  margin-bottom: 18px; line-height: 1.4;
+}
+.program-meta{
+  display: flex; justify-content: space-between;
+  font-size: 11px; color: #aaa;
+  padding-bottom: 16px; border-bottom: 1px solid #f0f0f0;
+  margin-bottom: 16px;
+}
+.program-btn{
+  font-size: 12px; color: #2c1b5e; font-weight: bold;
+  display: inline-flex; align-items: center; gap: 8px;
+  transition: gap .3s;
+}
+.program-btn:hover{ gap: 14px; }
+
+/* ================= 响应式补充 ================= */
+@media (max-width: 900px){
+  .edu-hero{ height: 60vh; min-height: 380px; }
+  .edu-hero-title{ font-size: 28px; }
+  .edu-hero-inner{ padding: 0 20px; }
+  .programs{ padding: 50px 20px; }
+  .programs-head{ flex-direction: column; align-items: flex-start; gap: 16px; }
+  .programs-intro{ text-align: left; }
+  .program-grid{ grid-template-columns: repeat(2, 1fr); }
+  .programs-tabs{ gap: 20px; overflow-x: auto; }
+}
+@media (max-width: 600px){
+  .program-grid{ grid-template-columns: 1fr; }
+  .edu-hero-title{ font-size: 23px; }
+}
 /* ================= 响应式 ================= */
 @media (max-width: 900px) {
   .hero, .special-exhibition, .hl-grid {
