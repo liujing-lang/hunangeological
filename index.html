@@ -7,260 +7,204 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="header">
-  <div class="logo">湖南省地质博物馆</div>
+<div class="progress-bar" id="progressBar"></div>
+
+<header class="header" id="header">
+  <div class="logo" onclick="goHome()">湖南省地质博物馆</div>
   <nav class="nav">
     <a href=" ">展厅导览</a >
-    <a href="#">参观服务</a >
-    <a href="#">研学活动</a >
-    <a href="#">关于我们</a >
-    <a href="#" class="btn-reserve">预约参观</a >
+    <a href="#services">参观服务</a >
+    <a href="#programs">研学活动</a >
+    <a href="#special">特约展览</a >
+    <a href="#shopView" onclick="switchView('shop')">文创商店</a >
+    <a href="#" class="btn-reserve ripple">预约参观</a >
   </nav>
 </header>
 
-<main class="main-content">
-  <section class="hero">
-    <div class="hero-text">
+<main id="homeView">
+  <section class="hero" id="top">
+    <div class="hero-text reveal">
       <h1>湖南省<br>地质博物馆</h1>
       <div class="hero-sub">4.6 BILLION YEARS OF EARTH</div>
       <div class="hero-meta">Hunan Geological Museum · Since 1958 · Changsha</div>
       <div class="hero-nav">
-        <span>展厅导览</span> · <span>参观服务</span> · <span>研学活动</span> · <span>特约展览</span>
+        <a href="#halls">展厅导览</a >·<a href="#services">参观服务</a >·<a href="#programs">研学活动</a >·<a href="#special">特约展览</a >
       </div>
       <div class="hero-btn">
-        <a href="#" class="p-black">PLAN YOUR VISIT</a >
-        <a href="#" class="p-line">EXPLORE HALLS →</a >
+        <a href="#services" class="p-black ripple">PLAN YOUR VISIT</a >
+        <a href="#halls" class="p-line ripple">EXPLORE HALLS →</a >
       </div>
     </div>
-    <div class="hero-img-wrap">
+    <div class="hero-img-wrap reveal">
       <img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790152096/22.jpg" alt="矿物" class="hero-img">
       <span class="img-tag">萤石 | 湖南郴州 | 中国湖南</span>
     </div>
   </section>
 
-  <section class="halls-section">
-    <div class="section-head">
+  <section class="halls-section" id="halls">
+    <div class="section-head reveal">
       <h2 class="section-title">常设展厅</h2>
       <span class="section-en">PERMANENT COLLECTIONS</span>
     </div>
     <div class="exhibition-grid">
-      <div class="exhibition-card">
-        <img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790236163/icon1.webp" alt="地球图标" class="card-icon">
-        <h3 class="card-title">地球演化厅</h3>
-        <p class="card-en">History of Earth</p >
-        <span class="card-number">01</span>
-      </div>
-      <div class="exhibition-card">
-        <img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790236164/icon2.webp" alt="钻石图标" class="card-icon">
-        <h3 class="card-title">矿产资源厅</h3>
-        <p class="card-en">Mineral Resources</p >
-        <span class="card-number">02</span>
-      </div>
-      <div class="exhibition-card">
-        <img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790236165/icon3.webp" alt="化石图标" class="card-icon">
-        <h3 class="card-title">古生物化石厅</h3>
-        <p class="card-en">Paleontology & Fossils</p >
-        <span class="card-number">03</span>
-      </div>
-      <div class="exhibition-card">
-        <img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790236165/icon4.webp" alt="山水图标" class="card-icon">
-        <h3 class="card-title">湖湘山水厅</h3>
-        <p class="card-en">Hunan Landscape</p >
-        <span class="card-number">04</span>
-      </div>
-      <div class="exhibition-card">
-        <img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790236165/icon5.webp" alt="地学图标" class="card-icon">
-        <h3 class="card-title">地学知识厅</h3>
-        <p class="card-en">Earth Science</p >
-        <span class="card-number">05</span>
-      </div>
-      <div class="exhibition-card card-featured">
-        <span class="featured-tag">2F · 镇馆之宝常设展</span>
-        <h3 class="card-title">矿物宝石厅</h3>
-        <p class="card-en">Mineral & Gemstone Hall</p >
-        <div class="featured-tags">
-          <span>锰铝石榴石</span>
-          <span>辰砂晶体</span>
-          <span>萤石球</span>
-        </div>
-        <span class="card-number">06</span>
-      </div>
+      <div class="exhibition-card reveal"><img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790236163/icon1.webp" alt="地球" class="card-icon"><h3 class="card-title">地球演化厅</h3><p class="card-en">History of Earth</p ><span class="card-number">01</span></div>
+      <div class="exhibition-card reveal"><img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790236164/icon2.webp" alt="钻石" class="card-icon"><h3 class="card-title">矿产资源厅</h3><p class="card-en">Mineral Resources</p ><span class="card-number">02</span></div>
+      <div class="exhibition-card reveal"><img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790236165/icon3.webp" alt="化石" class="card-icon"><h3 class="card-title">古生物化石厅</h3><p class="card-en">Paleontology & Fossils</p ><span class="card-number">03</span></div>
+      <div class="exhibition-card reveal"><img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790236165/icon4.webp" alt="山水" class="card-icon"><h3 class="card-title">湖湘山水厅</h3><p class="card-en">Hunan Landscape</p ><span class="card-number">04</span></div>
+      <div class="exhibition-card reveal"><img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790236165/icon5.webp" alt="地学" class="card-icon"><h3 class="card-title">地学知识厅</h3><p class="card-en">Earth Science</p ><span class="card-number">05</span></div>
+      <div class="exhibition-card card-featured reveal"><span class="featured-tag">2F·镇馆之宝常设展</span><h3 class="card-title">矿物宝石厅</h3><p class="card-en">Mineral & Gemstone Hall</p ><div class="featured-tags"><span>锰铝石榴石</span><span>辰砂晶体</span><span>萤石球</span></div><span class="card-number">06</span></div>
     </div>
   </section>
 
-  <section class="special-exhibition">
-    <div class="special-left">
+  <section class="special-exhibition" id="special">
+    <div class="special-left reveal">
       <span class="special-en">SPECIAL EXHIBITION / 特约展览</span>
-      <h2>晶彩世界</h2>
-      <h3>国际矿物晶体大展</h3>
-      <div class="exh-info"><span>展期 2024.10.01-2025.03.31</span><span>地点 3F 临时展厅</span></div>
+      <h2>晶彩世界</h2><h3>国际矿物晶体大展</h3>
+      <div class="exh-info"><span>展期 2024.10.01-2025.03.31</span><span>地点 3F临时展厅</span></div>
       <p class="desc">汇聚来自全球28个国家、逾600件珍稀矿物晶体标本，涵盖自形晶体、双晶、包裹体及荧光矿物，是迄今为止规模最大的国际矿物晶体联展。</p >
-      <a href="" class="btn-reserve">预约参观 RESERVE</a >
+      <a href="#services" class="btn-reserve ripple">预约参观 RESERVE</a >
       <div class="past-exh">
         <span class="past-title">PAST EXHIBITIONS</span>
         <div class="past-grid">
-          <div><img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790151943/img5.webp" alt="中国恐龙大展"><p>中国恐龙大展<br>2023</p ></div>
-          <div><img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790151944/img4.webp" alt="矿石万象"><p>矿石万象·湖南特展<br>2022</p ></div>
-          <div><img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790151943/img1.webp" alt="宝石之路"><p>宝石之路·丝路矿物展<br>2022</p ></div>
-          <div><img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790151943/img3.webp" alt="白垩纪奇迹"><p>白垩纪奇迹<br>2021</p ></div>
+          <div><img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790151943/img5.webp" alt="恐龙"><p>中国恐龙大展<br>2023</p ></div>
+          <div><img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790151944/img4.webp" alt="矿石"><p>矿石万象·湖南特展<br>2022</p ></div>
+          <div><img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790151943/img1.webp" alt="宝石"><p>宝石之路·丝路矿物展<br>2022</p ></div>
+          <div><img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790151943/img3.webp" alt="白垩纪"><p>白垩纪奇迹<br>2021</p ></div>
           <div><img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790151943/img2.webp" alt="玉色"><p>玉色-从黑白到斑斓<br>2020</p ></div>
         </div>
       </div>
     </div>
-    <div class="special-right">
-      <div class="img-skew">
-        <img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790151943/img6.webp" alt="碧玺">
-      </div>
+    <div class="special-right reveal">
+      <div class="img-skew"><img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790151943/img6.webp" alt="碧玺"></div>
       <p class="img-desc">本展览由湖南省地质博物馆与国际矿物学联合会联合主办，设置互动探索区、专业摄影区及儿童科普角</p >
     </div>
   </section>
 
-  <section class="highlights">
-    <div class="section-head"><h2 class="section-title">精品赏析</h2><span class="section-en">HIGHLIGHTS</span></div>
+  <section class="highlights" id="highlights">
+    <div class="section-head reveal"><h2 class="section-title">精品赏析</h2><span class="section-en">HIGHLIGHTS</span></div>
     <div class="hl-grid">
-      <div class="hl-main">
-        <img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790151944/img7.webp" alt="石英晶簇">
-        <div class="hl-main-info"><div class="hl-main-name">石英晶簇</div><div class="hl-main-meta">产自湖南郴州 · 三方晶系 · SiO₂</div></div>
-      </div>
+      <div class="hl-main reveal"><img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790151944/img7.webp" alt="石英晶簇"><div class="hl-main-info"><div class="hl-main-name">石英晶簇</div><div class="hl-main-meta">产自湖南郴州·三方晶系·SiO₂</div></div></div>
       <div class="hl-side">
-        <div class="hl-item">
-          <img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790151944/img8.webp" alt="紫水晶">
-          <div class="hl-item-info"><div class="hl-item-name">紫水晶晶簇</div><div class="hl-item-meta">产自广西 · 六方晶系</div></div>
-        </div>
-        <div class="hl-item">
-          <img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790151944/img9.webp" alt="绿色萤石">
-          <div class="hl-item-info"><div class="hl-item-name">绿色萤石</div><div class="hl-item-meta">产自湖南桃江 · 等轴晶系 · CaF₂</div></div>
-        </div>
+        <div class="hl-item reveal"><img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790151944/img8.webp" alt="紫水晶"><div class="hl-item-info"><div class="hl-item-name">紫水晶晶簇</div><div class="hl-item-meta">产自广西·六方晶系</div></div></div>
+        <div class="hl-item reveal"><img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790151944/img9.webp" alt="绿色萤石"><div class="hl-item-info"><div class="hl-item-name">绿色萤石</div><div class="hl-item-meta">产自湖南桃江·等轴晶系·CaF₂</div></div></div>
       </div>
     </div>
   </section>
 
-  <!-- ===== 科普教育 Hero（图3）===== -->
-  <section class="edu-hero">
+  <section class="edu-hero" id="services">
     <div class="edu-hero-mask"></div>
-    <div class="edu-hero-inner">
+    <div class="edu-hero-inner reveal">
       <div class="edu-hero-text">
         <div class="edu-hero-en">PUBLIC EDUCATION</div>
-        <h2 class="edu-hero-title">科普教育 · 探索地球奥秘</h2>
+        <h2 class="edu-hero-title">科普教育·探索地球奥秘</h2>
         <p class="edu-hero-desc">在观察、触摸与思考中，重新认识脚下这颗蔚蓝星球。</p >
-        <a href="#programs" class="edu-hero-btn">查看近期活动 <span>→</span></a >
+        <a href="#programs" class="edu-hero-btn ripple">查看近期活动 <span>→</span></a >
       </div>
     </div>
   </section>
 
-  <!-- ===== 近期活动（图4）===== -->
   <section class="programs" id="programs">
-    <div class="programs-head">
-      <div class="programs-head-left">
-        <div class="programs-en">UPCOMING PROGRAMS</div>
-        <h2 class="programs-title">近期活动</h2>
-      </div>
+    <div class="programs-head reveal">
+      <div class="programs-head-left"><div class="programs-en">UPCOMING PROGRAMS</div><h2 class="programs-title">近期活动</h2></div>
       <p class="programs-intro">从矿物晶体到远古生命，我们为不同年龄的探索者准备了丰富的地球科学体验。</p >
     </div>
-    <div class="programs-tabs">
-      <a href="#" class="active">全部活动</a >
-      <a href="#">研学课程</a >
-      <a href="#">专家讲座</a >
-      <a href="#">亲子工坊</a >
-      <a href="#">志愿者招募</a >
+    <div class="programs-tabs reveal">
+      <button class="tab active" data-tab="all">全部活动</button>
+      <button class="tab" data-tab="course">研学课程</button>
+      <button class="tab" data-tab="lecture">专家讲座</button>
+      <button class="tab" data-tab="family">亲子工坊</button>
+      <button class="tab" data-tab="volunteer">志愿者招募</button>
     </div>
     <div class="program-grid">
-      <div class="program-card">
-        <div class="program-img-wrap">
-          <span class="program-num">01</span>
-          <img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1796284847/7.webp" alt="研学课程">
-        </div>
-        <div class="program-body">
-          <div class="program-cat">研学课程</div>
-          <h3 class="program-name">小小地质学家：矿物的秘密</h3>
-          <div class="program-meta"><span>2025.06.14</span><span>适合 8-12 岁</span></div>
-          <a href="#" class="program-btn">预约报名 <span>→</span></a >
-        </div>
+      <div class="program-card reveal" data-type="course">
+        <div class="program-img-wrap"><span class="program-num">01</span>< img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1796284847/7.webp" alt="研学"></div>
+        <div class="program-body"><div class="program-cat">研学课程</div><h3 class="program-name">小小地质学家：矿物的秘密</h3><div class="program-meta"><span>2025.06.14</span><span>适合8-12岁</span></div><a href="#" class="program-btn ripple">预约报名 <span>→</span></a ></div>
       </div>
-      <div class="program-card">
-        <div class="program-img-wrap">
-          <span class="program-num">02</span>
-          <img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1796285085/8.webp" alt="亲子工坊">
-        </div>
-        <div class="program-body">
-          <div class="program-cat">亲子工坊</div>
-          <h3 class="program-name">化石拓印与远古生命手记</h3>
-          <div class="program-meta"><span>2025.06.22</span><span>适合 6-10 岁</span></div>
-          <a href="#" class="program-btn">预约报名 <span>→</span></a >
-        </div>
+      <div class="program-card reveal" data-type="family">
+        <div class="program-img-wrap"><span class="program-num">02</span>< img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1796285085/8.webp" alt="亲子"></div>
+        <div class="program-body"><div class="program-cat">亲子工坊</div><h3 class="program-name">化石拓印与远古生命手记</h3><div class="program-meta"><span>2025.06.22</span><span>适合6-10岁</span></div><a href="#" class="program-btn ripple">预约报名 <span>→</span></a ></div>
       </div>
-      <div class="program-card">
-        <div class="program-img-wrap">
-          <span class="program-num">03</span>
-          <img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1796285277/9.webp" alt="专家讲座">
-        </div>
-        <div class="program-body">
-          <div class="program-cat">专家讲座</div>
-          <h3 class="program-name">从一块石头读懂湖南亿万年</h3>
-          <div class="program-meta"><span>2025.07.05</span><span>适合 12 岁以上</span></div>
-          <a href="#" class="program-btn">预约报名 <span>→</span></a >
-        </div>
+      <div class="program-card reveal" data-type="lecture">
+        <div class="program-img-wrap"><span class="program-num">03</span>< img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1796285277/9.webp" alt="讲座"></div>
+        <div class="program-body"><div class="program-cat">专家讲座</div><h3 class="program-name">从一块石头读懂湖南亿万年</h3><div class="program-meta"><span>2025.07.05</span><span>适合12岁以上</span></div><a href="#" class="program-btn ripple">预约报名 <span>→</span></a ></div>
       </div>
     </div>
   </section>
 </main>
 
-<footer class="site-footer">
+<main id="shopView" style="display:none">
+  <section class="shop-hero">
+    <div class="shop-hero-inner reveal">
+      <div class="edu-hero-en">MUSEUM SHOP</div>
+      <h2 class="shop-hero-title">把地球带回家</h2>
+      <p class="edu-hero-desc">从矿物复刻到宝石首饰，把 46 亿年的故事收进日常。</p >
+      <a href=" " class="shop-hero-btn ripple">浏览商品 <span>→</span></a >
+    </div>
+  </section>
+  <section class="shop-section" id="shopGrid">
+    <div class="section-head reveal"><h2 class="section-title">精选文创</h2><span class="section-en">CURATED GOODS</span></div>
+    <div class="shop-grid">
+      <div class="shop-card reveal"><div class="shop-img-wrap"><span class="shop-tag">矿物</span>< img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790152096/22.jpg" alt="萤石摆件"><button class="shop-cart ripple" onclick="addCart(this)">加入购物车</button></div><div class="shop-body"><div class="shop-cat">矿石标本</div><div class="shop-name">萤石晶簇摆件</div><div class="shop-bottom"><span class="shop-price">¥ 128</span><a href="#" class="shop-btn ripple">查看详情 <span>→</span></a ></div></div></div>
+      <div class="shop-card reveal"><div class="shop-img-wrap"><span class="shop-tag">化石</span>< img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790151943/img5.webp" alt="恐龙模型"><button class="shop-cart ripple" onclick="addCart(this)">加入购物车</button></div><div class="shop-body"><div class="shop-cat">仿真模型</div><div class="shop-name">恐龙化石拼装模型</div><div class="shop-bottom"><span class="shop-price">¥ 89</span><a href="#" class="shop-btn ripple">查看详情 <span>→</span></a ></div></div></div>
+      <div class="shop-card reveal"><div class="shop-img-wrap"><span class="shop-tag">文具</span>< img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790151944/img7.webp" alt="晶簇书签"><button class="shop-cart ripple" onclick="addCart(this)">加入购物车</button></div><div class="shop-body"><div class="shop-cat">文创文具</div><div class="shop-name">石英晶簇金属书签</div><div class="shop-bottom"><span class="shop-price">¥ 39</span><a href="#" class="shop-btn ripple">查看详情 <span>→</span></a ></div></div></div>
+      <div class="shop-card reveal"><div class="shop-img-wrap"><span class="shop-tag">珠宝</span>< img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790151944/img8.webp" alt="紫水晶"><button class="shop-cart ripple" onclick="addCart(this)">加入购物车</button></div><div class="shop-body"><div class="shop-cat">天然宝石</div><div class="shop-name">紫水晶原石吊坠</div><div class="shop-bottom"><span class="shop-price">¥ 199</span><a href="#" class="shop-btn ripple">查看详情 <span>→</span></a ></div></div></div>
+      <div class="shop-card reveal"><div class="shop-img-wrap"><span class="shop-tag">科普</span>< img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790151944/img9.webp" alt="科普书"><button class="shop-cart ripple" onclick="addCart(this)">加入购物车</button></div><div class="shop-body"><div class="shop-cat">科普读物</div><div class="shop-name">《湖南亿万年》绘本</div><div class="shop-bottom"><span class="shop-price">¥ 58</span><a href="#" class="shop-btn ripple">查看详情 <span>→</span></a ></div></div></div>
+      <div class="shop-card reveal"><div class="shop-img-wrap"><span class="shop-tag">纪念</span>< img src="https://res.cloudinary.com/ffpihkk4/image/upload/v1790151943/img6.webp" alt="碧玺"><button class="shop-cart ripple" onclick="addCart(this)">加入购物车</button></div><div class="shop-body"><div class="shop-cat">纪念收藏</div><div class="shop-name">碧玺晶彩纪念徽章</div><div class="shop-bottom"><span class="shop-price">¥ 45</span><a href="#" class="shop-btn ripple">查看详情 <span>→</span></a ></div></div></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="servicesFoot">
   <div class="footer-container">
-    <div class="footer-col footer-left">
-      <div class="logo">湖南省地质博物馆</div>
-      <div class="slogan">探索地球46亿年的奥秘</div>
-      <div class="icon-group">
-        <div class="box-icon"></div><div class="box-icon"></div>
-        <div class="box-icon"></div><div class="box-icon"></div>
-      </div>
-    </div>
-    <div class="footer-col">
-      <h4>参观信息</h4>
-      <p>长沙市天心区杉木冲西路49号</p >
-      <p>地铁1号线省政府站</p >
-      <p>周二至周日 9:00-17:00</p >
-      <p>0731-8588-6120</p >
-    </div>
-    <div class="footer-col">
-      <h4>快速链接</h4>
-      <ul>
-        <li><a href="#">展厅导览</a ></li>
-        <li><a href="#">参观须知</a ></li>
-        <li><a href="#">预约入口</a ></li>
-        <li><a href="#">研学活动</a ></li>
-        <li><a href="#">志愿者招募</a ></li>
-      </ul>
-    </div>
-    <div class="footer-col news">
-      <h4>最新动态</h4>
-      <span class="date">2024-10-11</span>
-      <p>晶彩世界展正式开幕，首日接待观众逾三千人</p >
-      <span class="date">2024-09-28</span>
-      <p>我馆新增"4D地球剧场"，10月1日正式运营</p >
-      <span class="date">2024-09-15</span>
-      <p>2024年度研学课程招募正式启动</p >
-    </div>
-    <div class="footer-col">
-      <h4>订阅科普资讯</h4>
-      <div class="email-box">
-        <input type="email" placeholder="您的电子邮箱">
-        <button>→</button>
-      </div>
-      <div class="group">
-        <div class="group1"><div class="p">□</div><p>公众号</p ></div>
-        <div class="group2"><div class="p">□</div><p>小程序</p ></div>
-      </div>
-    </div>
+    <div class="footer-col footer-left"><div class="logo">湖南省地质博物馆</div><div class="slogan">探索地球46亿年的奥秘</div><div class="icon-group"><div class="box-icon"></div><div class="box-icon"></div><div class="box-icon"></div><div class="box-icon"></div></div></div>
+    <div class="footer-col"><h4>参观信息</h4><p>长沙市天心区杉木冲西路49号</p ><p>地铁1号线省政府站</p ><p>周二至周日9:00-17:00</p ><p>0731-8588-6120</p ></div>
+    <div class="footer-col"><h4>快速链接</h4><ul><li><a href="#halls">展厅导览</a ></li><li><a href="#services">参观须知</a ></li><li><a href="#services">预约入口</a ></li><li><a href="#programs">研学活动</a ></li><li><a href="#programs">志愿者招募</a ></li></ul></div>
+    <div class="footer-col news"><h4>最新动态</h4><span class="date">2024-10-11</span><p>晶彩世界展正式开幕，首日接待观众逾三千人</p ><span class="date">2024-09-28</span><p>我馆新增"4D地球剧场"，10月1日正式运营</p ><span class="date">2024-09-15</span><p>2024年度研学课程招募正式启动</p ></div>
+    <div class="footer-col"><h4>订阅科普资讯</h4><div class="email-box"><input type="email" placeholder="输入邮箱"><button class="ripple">订阅</button></div><div class="group"><div>微信</div><div>微博</div><div>抖音</div></div></div>
   </div>
-  <div class="footer-bottom">
-    <span>© 2024 湖南省地质博物馆</span>
-    <div class="bottom-links">
-      <a href="#">湘ICP备200400003号</a >
-      <a href="#">隐私政策</a >
-      <a href="#">无障碍访问</a >
-    </div>
-  </div>
+  <div class="footer-bottom"><span>© 2024 湖南省地质博物馆 版权所有</span><div class="bottom-links"><a href="#">隐私政策</a ><a href="#">网站声明</a ></div></div>
 </footer>
+
+<button class="back-top" id="backTop" onclick="goTop()" aria-label="返回顶部">↑</button>
+<div class="toast" id="toast"></div>
+
+<script>
+document.documentElement.style.scrollBehavior='smooth';
+const header=document.getElementById('header'),progress=document.getElementById('progressBar'),backTop=document.getElementById('backTop');
+window.addEventListener('scroll',()=>{
+  const y=window.scrollY,h=document.documentElement.scrollHeight-window.innerHeight;
+  header.classList.toggle('scrolled',y>50);
+  progress.style.width=(y/h*100)+'%';
+  backTop.classList.toggle('show',y>window.innerHeight*0.6);
+});
+function goTop(){window.scrollTo({top:0,behavior:'smooth'});}
+const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);}})},{threshold:0.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.querySelectorAll('.ripple').forEach(el=>el.addEventListener('click',function(e){
+  const r=this.getBoundingClientRect(),s=document.createElement('span'),d=Math.max(r.width,r.height);
+  s.className='ripple-ink';s.style.width=s.style.height=d+'px';s.style.left=(e.clientX-r.left-d/2)+'px';s.style.top=(e.clientY-r.top-d/2)+'px';
+  this.appendChild(s);setTimeout(()=>s.remove(),650);
+}));
+const tabs=document.querySelectorAll('.tab'),cards=document.querySelectorAll('.program-card');
+tabs.forEach(t=>t.addEventListener('click',()=>{
+  tabs.forEach(x=>x.classList.remove('active'));t.classList.add('active');
+  const v=t.dataset.tab;
+  cards.forEach(c=>c.style.display=(v==='all'||c.dataset.type===v)?'':'none');
+}));
+function switchView(v){
+  document.getElementById('homeView').style.display=v==='home'?'':'none';
+  document.getElementById('shopView').style.display=v==='shop'?'':'none';
+  window.scrollTo({top:0,behavior:'smooth'});
+  setTimeout(()=>document.querySelectorAll('#shopView .reveal').forEach(el=>{if(!el.classList.contains('visible'))el.classList.add('visible')}),100);
+}
+function goHome(){switchView('home');}
+function addCart(btn){
+  if(btn.dataset.done)return;
+  btn.dataset.done='1';btn.textContent='✓ 已加入';
+  const t=document.getElementById('toast');t.textContent='已加入购物车，感谢选购！';t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'),2200);
+  setTimeout(()=>{btn.dataset.done='';btn.textContent='加入购物车'},1800);
+}
+</script>
 </body>
 </html>
